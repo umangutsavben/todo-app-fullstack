@@ -1,4 +1,4 @@
-const jwt = require("jasonwebtoken");
+const jwt = require("jsonwebtoken");
 function auth(req,res,next){
     const token = req.headers.authorization;
     if(!token){
@@ -19,4 +19,4 @@ function auth(req,res,next){
     }
 }
 
-module.exports = auth;
+module.exports = auth; 

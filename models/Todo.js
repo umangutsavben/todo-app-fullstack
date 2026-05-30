@@ -7,7 +7,7 @@ const TodoSchema = new Schema({
     title : string,
     completed : {
         type: boolean,
-        default: flase
+        default: false
     },
     userId : ObjectId
 });
